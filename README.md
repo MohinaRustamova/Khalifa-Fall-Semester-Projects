@@ -2,12 +2,12 @@
 
 Course projects from my Fall 2026 exchange semester at Khalifa University, Abu Dhabi.
 
-| Course | Code |
-|---|---|
-| [Introduction to Machine Learning](./Intro-to-Machine-Learning) | COSC 434 |
-| [Operating Systems](./Operating-Systems) | COSC 354 |
-| [Systems Project Management](./Systems-Project-Management) | ESMA 362 |
-| [Robot Modelling](./Robot-Modelling) | ROBO 303 |
+| Course | Code | Project |
+|---|---|---|
+| [Introduction to Machine Learning](./Intro-to-Machine-Learning) | COSC 434 | Blood cell classification: SVM vs CNNs |
+| [Operating Systems](./Operating-Systems) | COSC 354 | Coming soon |
+| [Systems Project Management](./Systems-Project-Management) | ESMA 362 | Coming soon |
+| [Robot Modelling](./Robot-Modelling) | ROBO 303 | Coming soon |
 
 ## Author
 
