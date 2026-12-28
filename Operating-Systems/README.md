@@ -1,4 +1,4 @@
-# Operating Systems
+# Operating Systems (COSC 354)
 
 Khalifa University, Fall 2026
 
