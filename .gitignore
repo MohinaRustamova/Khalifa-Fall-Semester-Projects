@@ -7,3 +7,8 @@ venv/
 .DS_Store
 *.o
 *.out
+Operating-Systems/phase1
+Operating-Systems/phase2_server
+Operating-Systems/phase2_client
+Operating-Systems/phase3_server
+Operating-Systems/phase3_client

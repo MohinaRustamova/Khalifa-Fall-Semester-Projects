@@ -5,7 +5,7 @@ Course projects from my Fall 2026 exchange semester at Khalifa University, Abu D
 | Course | Code | Project |
 |---|---|---|
 | [Introduction to Machine Learning](./Intro-to-Machine-Learning) | COSC 434 | Blood cell classification: SVM vs CNNs |
-| [Operating Systems](./Operating-Systems) | COSC 354 | Coming soon |
+| [Operating Systems](./Operating-Systems) | COSC 354 | MyShell: a remote multitasking shell in C |
 | [Systems Project Management](./Systems-Project-Management) | ESMA 362 | Coming soon |
 | [Robot Modelling](./Robot-Modelling) | ROBO 303 | Coming soon |
 
